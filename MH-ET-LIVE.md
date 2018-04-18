@@ -24,3 +24,7 @@ Connection | Pin  | Connection     | Pin  | . | Pin  | Connection   | Pin  | Con
 
 * USB, using ESP32Firmata (work in progress)
 * Wifi, using ESP32FirmataWifi (work in progress)
+
+# Arduino IDE
+
+You can use the ESP32 Dev Module profile from the ESP32 Boards package.
