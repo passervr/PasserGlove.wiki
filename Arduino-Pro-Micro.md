@@ -15,6 +15,10 @@ Variant   | Compatibility
 Connection     | Pin | USB | Pin | Connection
 ---------------|-----|-----|-----|-----------
  .             | TXO |     | RAW | Battery +
+
+# Arduino IDE
+
+You can use the standard Arduino Pro or Pro Mini profile.
  .             | RXI |     | GND | Battery -
  .             | GND |     | RST | .
  GND           | GND |     | VCC | VCC
