@@ -4,7 +4,7 @@ The Passer Glove is an open source hardware/software project which enables you t
 
 # Supported Microcontrollers
 
-* Arduino Pro Micro
+* [[Arduino Pro Micro]]
 * Arduino Pro Mini
 * ESP8266
 * ESP32
