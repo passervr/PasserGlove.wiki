@@ -22,7 +22,7 @@ Connection | Pin  | Connection     | Pin  | . | Pin  | Connection   | Pin  | Con
 
 # Communication Options
 
-* USB, using ESP32Firmata (work in progress)
+* USB, using [ESP32Firmata](https://github.com/passervr/ESP32FirmataWifi) (work in progress)
 * Wifi, using [ESP32FirmataWifi](https://github.com/passervr/ESP32FirmataWifi) (work in progress)
 
 # Arduino IDE
