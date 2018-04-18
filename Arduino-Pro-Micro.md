@@ -15,10 +15,6 @@ Variant   | Compatibility
 Connection     | Pin | USB | Pin | Connection
 ---------------|-----|-----|-----|-----------
  .             | TXO |     | RAW | Battery +
-
-# Arduino IDE
-
-You can use the standard Arduino Pro or Pro Mini profile.
  .             | RXI |     | GND | Battery -
  .             | GND |     | RST | .
  GND           | GND |     | VCC | VCC
@@ -34,3 +30,7 @@ You can use the standard Arduino Pro or Pro Mini profile.
 # Communication Options
 
 * USB, using StandardFirmata
+
+# Arduino IDE
+
+You can use the standard Sparkfun Pro Micro profile from the Arduino AVR Boards package.
