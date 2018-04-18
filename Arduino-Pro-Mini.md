@@ -39,3 +39,7 @@ A8  |
 # Communication Options
 
 * external USB, using StandardFirmata
+
+# Arduino IDE
+
+You can use the standard Arduino Pro or Pro Mini profile.
