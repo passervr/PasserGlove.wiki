@@ -1,6 +1,4 @@
-Welcome to the PasserGlove wiki!
-
-The Passer Glove is an open source hardware/software project which enables you to build and use hand tracking gloves.
+Welcome to Passer Glove, an open source hardware/software project which enables you to build and use hand tracking gloves.
 
 # Supported Microcontrollers
 
