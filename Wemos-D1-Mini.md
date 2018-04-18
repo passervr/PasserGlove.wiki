@@ -18,3 +18,7 @@ Connection     | Pin | USB | Pin | Connection
 
 * USB, using StandardFirmata
 * Wifi, using StandardFirmataWifi
+
+# Arduino IDE
+
+You can use the Wemos D1 R2 & Mini profile from the ESP 8266 package.
