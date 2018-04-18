@@ -1,5 +1,5 @@
 The Wemos D1 Mini can support 1 finger tracking and can communicate though USB or Wifi
-It can be powered through the USB connector. There are unconfirmed rumours that you can connect a Li-Ion battery to the 5V pin.
+It can be powered through the USB connector. There are unconfirmed rumours that you can connect a Li-Ion battery to the 5V pin (https://www.reddit.com/r/arduino/comments/4i9bjz/powering_wemos_d1_mini_using_batteries/)
 
 # Pin Configuration
 
