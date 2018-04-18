@@ -1,4 +1,5 @@
-The Arduino Pro Micro can support up to 5 finger tracking and has builtin USB support
+The Arduino Pro Micro can support up to 5 finger tracking and has builtin USB support.
+It can be powered through the USB connector or alternatively though the RAW/GND pins.
 
 # Pin Configuration
 
