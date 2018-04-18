@@ -12,7 +12,7 @@ Connection     | Pin | USB | Pin | Connection
  SDA           | D6  |     | D3  | .
  SCL           | D7  |     | D4  | . 
  .             | D8  |     | G   | GND
- 3V3           | 3V3 |     | 5V  | .
+ VCC           | 3V3 |     | 5V  | .
 
 # Communication Options
 
