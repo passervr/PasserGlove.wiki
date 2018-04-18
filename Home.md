@@ -6,7 +6,7 @@ The Passer Glove is an open source hardware/software project which enables you t
 
 * [[Arduino Pro Micro]]
 * Arduino Pro Mini
-* ESP8266
+* [[Wemos D1 Mini]]
 * ESP32
 
 # Supported Rotation Sensors
