@@ -8,7 +8,7 @@ Connection     | Pin | USB | Pin | Connection
  .             | RST |     | TX  | .
  Index finger  | A0  |     | RX  | .
  .             | D0  |     | D1  | SCL
- GND           | D5  |     | D2  | SDA
+ .             | D5  |     | D2  | SDA
  .             | D6  |     | D3  | .
  .             | D7  |     | D4  | . 
  .             | D8  |     | G   | GND
