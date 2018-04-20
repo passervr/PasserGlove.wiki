@@ -9,8 +9,8 @@ Connection     | Pin | USB | Pin | Connection
  Index finger  | A0  |     | RX  | .
  .             | D0  |     | D1  | SCL
  GND           | D5  |     | D2  | SDA
- SDA           | D6  |     | D3  | .
- SCL           | D7  |     | D4  | . 
+ .             | D6  |     | D3  | .
+ .             | D7  |     | D4  | . 
  .             | D8  |     | G   | GND
  VCC           | 3V3 |     | 5V  | .
 
