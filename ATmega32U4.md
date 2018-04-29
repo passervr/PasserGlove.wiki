@@ -30,6 +30,8 @@ Connection     | Pin | USB | Pin | Connection
 # Communication Options
 
 * USB, using StandardFirmata
+* Bluetooth, using altered StandardFirmata. Firmata needs to use Serial1 instead of Serial. See Setup() function.
+If the baudrate of the HC-05 has not been changed, make sure Firmata.begin(57600) is changed to Firmata.begin(9600) in the setup() function of StandardFirmata. To change the baudrate, see https://github.com/rwaldron/johnny-five/wiki/Getting-Started-with-Johnny-Five-and-HC-05-Bluetooth-Serial-Port-Module. If your HC-05 does not have a key pin, but has a button, hold this button while connecting the +5V pin to get the device in AT mode.
 
 # Arduino IDE
 
