@@ -1,9 +1,10 @@
-The MH-ET LIVE is an ESP32 board can support up to 5 finger tracking and has builtin USB and Wifi support.
+An ESP32 board can support up to 5 finger tracking and has builtin USB, Wifi and Bluetooth.
 It can be powered through the USB connector.
 
-# Variants
+# Boards
 
-An pin-compatible alternative to the MH-ET Live is the TTGO ESP32 Mini. In addition to the MH-ET Live it provide a JST-GH type battery connection and on/off switch.
+* MH-ET LIVE. A mini-size board
+* TTGO ESP32 Mini. A mini-size board with a JST-GH type battery connection and a battery on/off switch.
 
 # Pin Configuration
 
