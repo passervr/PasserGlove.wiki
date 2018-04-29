@@ -6,7 +6,7 @@ The following microcontroller are recommended for the project because of their f
 
 * [[Arduino Pro Micro]]
 * [[Arduino Pro Mini]]
-* [[Wemos D1 Mini]] (ESP8266)
+* [[ESP8266]]
 * [[ESP32]]
 
 Other microcontrollers can be used as long as StandardFirmata is supported.
