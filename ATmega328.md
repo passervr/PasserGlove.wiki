@@ -1,7 +1,7 @@
-The Arduino Pro Mini can support up to 5 finger tracking but requires an external USB controller for communication.
+Boards based on the ATmega328 can support up to 5 finger tracking but requires an external USB controller for communication.
 It can be powered through the RAW/GND pins.
 
-# Variants
+# Boards
 
 The Arduino Pro Mini exists in 4 variants:
 
