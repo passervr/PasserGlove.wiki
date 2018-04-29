@@ -40,4 +40,4 @@ A8  |
 
 * external USB, using StandardFirmata
 * bluetooth (HC-05), using StandardFirmata.
-  If the baudrate of the HC-05 has not been changed, make sure Firmata.Begin(57600) is change to Firmata.Begin(9600) in the setup() function of StandardFirmata.
+  If the baudrate of the HC-05 has not been changed, make sure Firmata.begin(57600) is changed to Firmata.begin(9600) in the setup() function of StandardFirmata.
