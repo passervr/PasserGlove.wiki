@@ -14,10 +14,11 @@ Other microcontrollers can be used as long as StandardFirmata is supported.
 # Supported Rotation Sensors
 * BNO055
 
+# Supported Bend Sensors
+* FlexPoint Bend Sensors
+* SpectraSymbol
+
 # Supported Communication options
 * USB (all micocontrollers)
 * Bluetooth (ATmega328)
 * Wifi (ESP8266, ESP32)
-# Supported Bend Sensors
-* FlexPoint Bend Sensors
-* SpectraSymbol
