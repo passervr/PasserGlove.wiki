@@ -19,6 +19,6 @@ Other microcontrollers can be used as long as StandardFirmata is supported.
 * SpectraSymbol
 
 # Supported Communication options
-* USB (all micocontrollers)
-* Bluetooth (ATmega328)
-* Wifi (ESP8266, ESP32)
+* USB: all micocontrollers
+* Bluetooth: ATmega328, ATmega32U4(untested)
+* Wifi: ESP8266, ESP32
