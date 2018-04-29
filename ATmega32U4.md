@@ -1,7 +1,7 @@
-The Arduino Pro Micro can support up to 5 finger tracking and has builtin USB support.
+Boards based on the ATmega32U4 can support up to 5 finger tracking and has builtin USB support.
 It can be powered through the USB connector or alternatively though the RAW/GND pins.
 
-# Variants
+# Boards
 
 The Pro Micro exists in 2 variants:
 
