@@ -39,7 +39,5 @@ A8  |
 # Communication Options
 
 * external USB, using StandardFirmata
-
-# Arduino IDE
-
-You can use the standard Arduino Pro or Pro Mini profile.
+* bluetooth (HC-05), using StandardFirmata.
+  If the baudrate of the HC-05 has not been changed, make sure Firmata.Begin(57600) is change to Firmata.Begin(9600) in the setup() function of StandardFirmata.
