@@ -5,7 +5,7 @@ Welcome to Passer Glove, an open source hardware/software project which enables 
 The following microcontroller are recommended for the project because of their functionality and size:
 
 * [[Arduino Pro Micro]]
-* [[Arduino Pro Mini]]
+* [[ATmega32U4]]
 * [[ESP8266]]
 * [[ESP32]]
 
